@@ -15,7 +15,7 @@ Microsoft Windows presenta, tuttavia, delle particolarità: è consigliato usare
 * Eseguire il comando `mingw32-make setup` per creare le cartelle necessarie
 
 ## Compilazione ed esecuzione
-* Eseguire il comando `mingw32-make` per compilare
+* Eseguire il comando `mingw32-make PLATFORM=windows` per compilare
 * Eseguire il comando `mingw32-make run fp=posizioni.csv fm=misure.csv fo=out.csv` per eseguire il programma
 
 ![[Immagine Prompt dei Comandi]](https://github.com/RespirAVO/unicsv/blob/main/.github/unicsv-build-windows.PNG)
