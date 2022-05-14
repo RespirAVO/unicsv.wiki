@@ -16,6 +16,6 @@ Microsoft Windows presenta, tuttavia, delle particolarità: è consigliato usare
 
 ## Compilazione ed esecuzione
 * Eseguire il comando `mingw32-make` per compilare
-* Eseguire il comando `mingw32-make run fp=posizioni.csv fm=misure.csv fo=out.csv` per eseguire il programma
+* Eseguire il comando `.\bin\unicsv.exe -fp .\posizioni.csv -fm .\misure.csv -fo .\out.csv -um 5` per eseguire il programma
 
 ![[Immagine Prompt dei Comandi]](https://github.com/RespirAVO/unicsv/blob/main/.github/unicsv-build-windows.PNG)
